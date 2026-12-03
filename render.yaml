@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: notes-app-backend
+    runtime: docker
+    rootDir: backend
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: DB_PATH
+        value: /app/data/notes.db
