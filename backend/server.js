@@ -32,6 +32,15 @@ const validateNotePayload = (body) => {
   return { title: title.trim(), content: content.trim() };
 };
 
+// Root info route
+app.get('/', (req, res) => {
+  res.json({
+    status: 'ok',
+    service: 'Notes Manager API',
+    endpoints: ['/api/health', '/api/notes'],
+  });
+});
+
 // Health check
 app.get('/api/health', (req, res) => {
   res.json({ status: 'ok' });

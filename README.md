@@ -2,8 +2,7 @@
 
 A full-stack text-based note management web application built with **Vue 3**, **Node.js / Express**, and **SQLite**, styled with a **Pressed Stationery** aesthetic inspired by Japanese Hobonichi planners and low-contrast soft neumorphism.
 
-<!-- Replace with your deployed URL before submission -->
-> **Live Demo:** _Coming soon (deploy frontend & backend to add live URL)_
+> **Live Demo:** https://notes-app-seven-dusky.vercel.app/
 
 ---
 
